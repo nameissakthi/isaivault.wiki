@@ -1,5 +1,3 @@
-# IsaiVault
-
 Welcome to IsaiVault!
 
 IsaiVault is a cloud-based music player application that uses Google Drive as its music storage solution.
