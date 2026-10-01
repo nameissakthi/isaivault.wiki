@@ -1,5 +1,3 @@
-# Data Management
-
 IsaiVault does not currently use a dedicated backend database.
 
 Application-related information is maintained locally on the user's device and synchronized with Google Drive to keep the data updated and accessible.
