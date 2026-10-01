@@ -1,5 +1,3 @@
-# Google Integration
-
 IsaiVault uses Google OAuth 2.0 for authentication and the Google Drive API to access files stored in the user's Google Drive.
 
 Both integrations are handled directly by the React Native application without requiring a dedicated backend.
